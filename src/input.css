@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body{
+    background: #5db8f0;
+    background: linear-gradient(266deg, rgba(93, 184, 240, 0.83) 0%, rgba(252, 70, 107, 1) 100%);
+}

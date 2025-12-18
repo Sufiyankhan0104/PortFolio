@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — Sufiyan Khan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen text-white font-sans"
+  style="
+        background-image: url('./assets/portfolio-img.png');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+">
+
+  <!-- NAV (Matches index page) -->
+  <header class="shadow-sm bg-black/40 backdrop-blur-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+
+        <!-- Logo -->
+        <a href="index.html" class="text-2xl font-extrabold tracking-wide">
+          Sufiyan Khan
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex space-x-6 items-center font-medium text-white">
+          <a href="index.html" class="hover:text-blue-400 transition">Home</a>
+          <a href="about.html" class="hover:text-blue-400 transition">About</a>
+          <a href="projects.html" class="hover:text-blue-400 transition">Projects</a>
+          <a href="contact.html" class="hover:text-blue-400 transition">Contact</a>
+
+          <!-- Right-side LinkedIn Button -->
+          <a href="https://www.linkedin.com/in/sufiyan-khan-b4a442223" target="_blank"
+            class="hidden md:flex items-center justify-center 
+            fixed right-4 top-1/2 -translate-y-1/2 
+            bg-blue-600 text-white py-2 px-4 rounded-lg
+            shadow-xl hover:scale-110 transition duration-300 z-50">
+            LinkedIn
+          </a>
+        </nav>
+        <!-- Mobile Menu Button -->
+        <div class="md:hidden">
+          <button id="mobileBtn" aria-label="Toggle menu" class="p-2 rounded-md focus:outline-none focus:ring">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="white">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="md:hidden hidden bg-black/50 backdrop-blur border-t border-white/10">
+      <div class="px-4 py-3 space-y-1 text-white">
+        <a href="index.html" class="block py-2 hover:bg-blue-600 rounded px-2">Home</a>
+        <a href="about.html" class="block py-2 hover:bg-blue-600 rounded px-2">About</a>
+        <a href="projects.html" class="block py-2 hover:bg-blue-600 rounded px-2">Projects</a>
+        <a href="contact.html" class="block py-2 hover:bg-blue-600 rounded px-2">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENT -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-14 pb-16">
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <!-- Main Content (2 columns) -->
+      <div class="md:col-span-2 space-y-10">
+
+        <!-- ABOUT ME SECTION -->
+        <section class="p-6 bg-white/10 backdrop-blur border border-white/20 rounded-xl shadow">
+          <h1 class="text-3xl font-extrabold mb-4 text-blue-300">About Me</h1>
+
+          <p class="text-white/80 leading-relaxed">
+            Enthusiastic and detail-oriented MERN Stack Developer with strong foundational knowledge in MongoDB,
+            Express.js, React.js, and Node.js. Skilled in building responsive user interfaces, modern APIs and full-stack 
+            integration. Completed several hands-on real projects including CRUD apps, authentication, and dynamic UI components.
+            Passionate about writing clean code and continuously improving my development skills.
+          </p>
+
+          <h2 class="mt-8 text-xl font-semibold text-blue-300">Technical Skills</h2>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-3">
+            <span class="px-3 py-2 border border-white/20 bg-white/10 backdrop-blur rounded text-sm">HTML5</span>
+            <span class="px-3 py-2 border border-white/20 bg-white/10 backdrop-blur rounded text-sm">CSS3</span>
+            <span class="px-3 py-2 border border-white/20 bg-white/10 backdrop-blur rounded text-sm">JavaScript ES6</span>
+            <span class="px-3 py-2 border border-white/20 bg-white/10 backdrop-blur rounded text-sm">Tailwind CSS</span>
+            <span class="px-3 py-2 border border-white/20 bg-white/10 backdrop-blur rounded text-sm">React.js</span>
+            <span class="px-3 py-2 border border-white/20 bg-white/10 backdrop-blur rounded text-sm">Node & Express</span>
+            <span class="px-3 py-2 border border-white/20 bg-white/10 backdrop-blur rounded text-sm">MongoDB</span>
+            <span class="px-3 py-2 border border-white/20 bg-white/10 backdrop-blur rounded text-sm">Redux Toolkit</span>
+            <span class="px-3 py-2 border border-white/20 bg-white/10 backdrop-blur rounded text-sm">Next .js</span>
+          </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section class="p-6 bg-white/10 backdrop-blur border border-white/20 rounded-xl shadow">
+          <h2 class="text-xl font-semibold text-blue-300 mb-4">Experience</h2>
+
+          <div class="space-y-6 text-white/80">
+
+            <div>
+              <div class="flex items-center justify-between">
+                <strong class="text-white">Frontend Developer Intern — Pinepesoft Pvt. Ltd.</strong>
+                <span class="text-sm text-blue-200">Aug 2025 – Oct 2025</span>
+              </div>
+              <p class="text-sm mt-1">Built responsive UI components with React & Tailwind and integrated APIs for recharge, 
+                wallet and payments.</p>
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between">
+                <strong class="text-white">Full Stack Developer Intern — CETPA Infotech</strong>
+                <span class="text-sm text-blue-200">Oct 2024 – May 2025</span>
+              </div>
+              <p class="text-sm mt-1">Worked on MERN stack projects including backend routing, API development and reusable 
+                frontend components.</p>
+            </div>
+
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="mt-8 border-t border-white/20 text-white/70">
+      <div class="flex items-center justify-between flex-wrap">
+        <div>© <span id="yearAbout"></span> Sufiyan Khan</div>
+        <div>
+          <a href="index.html" class="hover:text-blue-400">Back to Home</a>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+ <script>
+  // mobile menu toggle (for contact)
+     const mobileBtn = document.getElementById("mobileBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+
+  mobileBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden"); // toggle visibility
+  });
+
+    // set year
+    document.getElementById('yearContact').textContent = new Date().getFullYear();
+
+    
+  </script>
+
+</body>
+
+</html>
